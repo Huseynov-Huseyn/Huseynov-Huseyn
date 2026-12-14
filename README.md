@@ -1,37 +1,32 @@
 # Hi, I'm Huseyn 👋
 
-**Full-stack developer → aspiring Machine Learning Engineer**
+**MSc Machine Learning student & researcher, working toward ML Engineering**
 
-Based in Baku, Azerbaijan 🇦🇿
+📍 Baku, Azerbaijan · 🎓 Azerbaijan Technical University (SABAH)
 
-I build and run [IdareEt](https://idareet.com), a multi-tenant ERP and accounting system.
-Now I'm going deeper into Python and machine learning, with the goal of becoming a professional ML engineer.
+I'm interested in computer vision and AI for small satellites and space science. Before moving into ML, I studied Information Technology and taught Java and Spring Boot.
 
-## 🔭 What I'm working on
+## 🛰️ Research
 
-- 🏢 **IdareEt**: multi-tenant ERP/accounting platform (architecture, deployment, stability)
-- 🐍 **Learning Python**: OOP, data structures, clean code ([python-lessons-and-exercises](https://github.com/Huseynov-Huseyn/python-lessons-and-exercises))
-- 🎯 **Next:** NumPy, Pandas, Scikit-learn, then deep learning
+**Promoting Space Science through Small Satellites: Innovations, Discoveries, and Future Prospects**
+Co-authored, presented at the 76th International Astronautical Congress (IAC 2025), Sydney.
+[DOI: 10.52202/083084-0116](https://doi.org/10.52202/083084-0116)
 
-## 🛠️ Tech stack
+## 🔭 Current focus
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+- 🐍 Python: from fundamentals to OOP, file handling and concurrency ([lessons and exercises](https://github.com/Huseynov-Huseyn/python-lessons-and-exercises))
+- 📊 NumPy and pandas
+- 🎯 Next: Matplotlib, scikit-learn, PyTorch
 
-## 📈 Learning roadmap
+## 🛠️ Tech
 
-- [x] Python basics (types, input, operators, control flow)
-- [x] Functions, OOP (classes, inheritance, class/static methods)
-- [ ] NumPy & Pandas
-- [ ] Data visualization (Matplotlib)
-- [ ] Machine learning with Scikit-learn
-- [ ] Deep learning (PyTorch)
+**Working with:** Python · Git  
+**Background:** Java · Spring Boot · MySQL
 
-## 📫 Let's connect
+## 💼 Earlier software work
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/huseynhuseynov-/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:huseynhuseyn343@gmail.com)
+**IdareEt**: multi-tenant ERP and accounting system (May to November, development paused). Built with AI-assisted coding; I owned the system design, business logic and technical decisions.
+
+## 📫 Contact
+
+[LinkedIn](https://www.linkedin.com/in/huseynhuseynov-/) · [Email](mailto:huseynhuseyn343@gmail.com) · [Links](https://linktr.ee/HuseynovHuseyn)
